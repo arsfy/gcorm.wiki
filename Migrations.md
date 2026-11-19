@@ -1,5 +1,3 @@
-# Migrations
-
 GCORM can generate migration files from schema changes. A migration directory
 contains SQL files plus a manifest describing the change set.
 
@@ -60,6 +58,9 @@ from embedded `.gcorm` files, see [Embedded DB Push](Embedded-DB-Push.md).
 - Changed models and fields.
 
 This makes generated migrations easier to inspect in code review.
+
+For trigger creation, replacement, and removal, including MySQL's script
+delimiter, see [Database Triggers](Triggers.md).
 
 ## Development Command
 
