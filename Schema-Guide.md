@@ -1,5 +1,3 @@
-# Schema Guide
-
 GCORM schema files use the `.gcorm` extension. They are the source of truth for
 generated Go models, query builders, and database DDL.
 
@@ -159,6 +157,7 @@ Common model attributes:
 - `@@index([...])`: index.
 - `@@map("table_name")`: map model to a database table name.
 - `@@schema("name")`: PostgreSQL schema name.
+- `@@trigger(...)` declares a row-level database trigger. See [Database Triggers](Triggers.md).
 
 ## Advanced Indexes
 
