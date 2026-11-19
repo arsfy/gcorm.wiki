@@ -1,5 +1,3 @@
-# GCORM Wiki
-
 GCORM is a schema-first ORM toolkit for Go. You describe your data model in
 `.gcorm` schema files, generate Go code, and use the generated `client`,
 `query`, and `model` packages with `database/sql`.
@@ -26,6 +24,7 @@ files, and push schema changes directly to a database.
 
 - [Configuration](Configuration.md)
 - [CLI Reference](CLI-Reference.md)
+- [Database Triggers](Triggers.md)
 - [Release and Upgrade](Release-and-Upgrade.md)
 
 ## Project Status
